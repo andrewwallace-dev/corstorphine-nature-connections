@@ -952,5 +952,185 @@
     "right": 2,
     "info": "This is the emblem of The Royal High School.",
     "photoKey": "school-emblem-10"
+  },
+  {
+    "emoji": "🌿",
+    "q": "Why did early settlers choose the narrow ridge where Corstorphine developed?",
+    "a": [
+      "It was close to the sea",
+      "It was dry ground between two lochs",
+      "It had a natural harbour",
+      "It contained a large coal seam"
+    ],
+    "right": 1,
+    "info": "The ridge provided dry, defensible ground between Corstorphine Loch and Gogar Loch."
+  },
+  {
+    "emoji": "📜",
+    "q": "According to one proposed Gaelic interpretation, what does the name Corstorphine mean?",
+    "a": [
+      "The hill of the deer",
+      "The place of the oak trees",
+      "A white hollow in a wet place",
+      "The crossing of the river"
+    ],
+    "right": 2,
+    "info": "The supplied historical account gives the interpretation ‘a white hollow in a wet place’. The origin of the name is debated."
+  },
+  {
+    "emoji": "📜",
+    "q": "Which name did early antiquarians associate with the alternative explanation ‘Torphin’s Cross’?",
+    "a": [
+      "Torphin",
+      "Malcolm",
+      "Duncan",
+      "Fergus"
+    ],
+    "right": 0,
+    "info": "An older theory associated the place name with a Norse proprietor named Torphin."
+  },
+  {
+    "emoji": "🕯️",
+    "q": "Why did medieval priests maintain an oil lamp on the wall of Corstorphine Old Parish Church?",
+    "a": [
+      "To signal the opening of the market",
+      "To illuminate the church clock",
+      "To warn of approaching armies",
+      "To guide travellers across boggy ground"
+    ],
+    "right": 3,
+    "info": "The lamp guided travellers between Edinburgh and Corstorphine on dark nights."
+  },
+  {
+    "emoji": "🕯️",
+    "q": "What was the Lamp Acre?",
+    "a": [
+      "A field used for growing church flowers",
+      "Land whose rent paid for the church beacon’s oil",
+      "A burial ground for priests",
+      "An area where candles were manufactured"
+    ],
+    "right": 1,
+    "info": "An acre of land was gifted to support the oil lamp."
+  },
+  {
+    "emoji": "🌊",
+    "q": "Where was the historic Lamp Acre situated?",
+    "a": [
+      "Beside the Union Canal",
+      "On Corstorphine Hill",
+      "Beside the Water of Leith at Murrayfield",
+      "Beside Gogar Burn"
+    ],
+    "right": 2,
+    "info": "The land was beside the Water of Leith at Murrayfield."
+  },
+  {
+    "emoji": "📚",
+    "q": "What did the Lamp Acre rent later help pay for when the beacon fell out of use?",
+    "a": [
+      "The village schoolmaster’s wages",
+      "The village blacksmith’s wages",
+      "Repairs to the castle",
+      "The parish road toll"
+    ],
+    "right": 0,
+    "info": "According to the local account, the rent later supported the village schoolmaster."
+  },
+  {
+    "emoji": "🏰",
+    "q": "What was the original purpose of the Corstorphine Dovecot?",
+    "a": [
+      "To store grain",
+      "To house hunting dogs",
+      "To shelter travellers",
+      "To provide fresh pigeon meat"
+    ],
+    "right": 3,
+    "info": "The dovecot supplied the laird with pigeon meat, particularly in winter."
+  },
+  {
+    "emoji": "👻",
+    "q": "Who is said to haunt Corstorphine as the White Lady?",
+    "a": [
+      "Margaret Dixon",
+      "Christian Nimmo",
+      "Mary Seton",
+      "Agnes Sampson"
+    ],
+    "right": 1,
+    "info": "Local legend associates the White Lady with Christian Nimmo."
+  },
+  {
+    "emoji": "🍁",
+    "q": "What colour makes the Corstorphine Sycamore’s spring foliage distinctive?",
+    "a": [
+      "Deep purple",
+      "Silver grey",
+      "Yellow-gold",
+      "Dark red"
+    ],
+    "right": 2,
+    "info": "Its distinctive feature is its yellow-gold spring foliage."
+  },
+  {
+    "emoji": "🌳",
+    "q": "Why must the distinctive Corstorphine Sycamore be propagated vegetatively rather than relying on seed?",
+    "a": [
+      "Its seedlings do not reliably reproduce the golden foliage",
+      "It grows only underwater",
+      "It has no leaves",
+      "It needs salt water to germinate"
+    ],
+    "right": 0,
+    "info": "The golden foliage trait is not reliably reproduced by seed."
+  },
+  {
+    "emoji": "🌳",
+    "q": "Where does a descendant of the original Corstorphine Sycamore grow?",
+    "a": [
+      "At Edinburgh Zoo’s entrance",
+      "Beside Drum Brae Library",
+      "In Union Park",
+      "At the gateway to the Old Parish Church"
+    ],
+    "right": 3,
+    "info": "The supplied account identifies a daughter tree at the church gateway."
+  },
+  {
+    "emoji": "🏠",
+    "q": "Why was a corner of old Corstorphine nicknamed Irish Corner?",
+    "a": [
+      "It was the site of an Irish embassy",
+      "Irish labourers lived there",
+      "It hosted an annual Irish festival",
+      "It was a stop on a ferry route"
+    ],
+    "right": 1,
+    "info": "Irish workers lived there while working on local transport projects and farms."
+  },
+  {
+    "emoji": "🍀",
+    "q": "What unusual terracotta figure was placed on the roofline of the former Black Bull Inn in 1904?",
+    "a": [
+      "A lion",
+      "A pigeon",
+      "A bearded elf",
+      "A unicorn"
+    ],
+    "right": 2,
+    "info": "Christopher Douglas Brown placed a terracotta elf or leprechaun on the gable."
+  },
+  {
+    "emoji": "🌷",
+    "q": "Who performed the opening ceremony for St Margaret’s Park in 1915?",
+    "a": [
+      "Margaret Dixon",
+      "Christian Nimmo",
+      "Christopher Douglas Brown",
+      "Queen Mary"
+    ],
+    "right": 0,
+    "info": "Margaret Dixon, the wife of Christopher Douglas Brown, officially opened the park."
   }
 ]
