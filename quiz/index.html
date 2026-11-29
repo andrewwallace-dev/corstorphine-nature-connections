@@ -513,7 +513,7 @@ assignPhotoKeys();
 function showPhoto(q){
   const figure = $('questionPhoto');
   const img = $('questionImage');
-  const asset = q.photoKey ? (photoAssets[q.photoKey] || (/^school-emblem-[1-5]$/.test(q.photoKey) ? {src: 'https://andy1962-jqthy.wordpress.com/wp-content/uploads/2026/11/quiz-emblem-' + q.photoKey.slice(-1) + '.png?w=600', label: 'School emblem with name removed'} : null)) : null;
+  const asset = q.photoKey ? (photoAssets[q.photoKey] || (/^school-emblem-(?:[1-9]|10)$/.test(q.photoKey) ? {src: 'https://andy1962-jqthy.wordpress.com/wp-content/uploads/2026/11/quiz-emblem-' + q.photoKey.split('-').pop() + '.png?w=600', label: 'School emblem with name removed'} : null)) : null;
   if(!asset){
     figure.classList.add('hidden');
     img.removeAttribute('src');
