@@ -822,5 +822,70 @@
     ],
     "right": 1,
     "info": "Hibernian won the 1879 Edinburgh Cup after defeating Hearts 2–0 in the final replay. Hearts had taken the title in 1878."
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "Clermiston Primary School",
+      "Corstorphine Primary School",
+      "Fox Covert Primary School",
+      "Gylemuir Primary School"
+    ],
+    "right": 0,
+    "info": "This is the emblem of Clermiston Primary School.",
+    "photoKey": "school-emblem-1"
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "Fox Covert Primary School",
+      "Corstorphine Primary School",
+      "Gylemuir Primary School",
+      "East Craigs Primary School"
+    ],
+    "right": 1,
+    "info": "This is the emblem of Corstorphine Primary School.",
+    "photoKey": "school-emblem-2"
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "East Craigs Primary School",
+      "Gylemuir Primary School",
+      "Fox Covert Primary School",
+      "Carrick Knowe Primary School"
+    ],
+    "right": 2,
+    "info": "This is the emblem of Fox Covert Primary School.",
+    "photoKey": "school-emblem-3"
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "Fox Covert Primary School",
+      "Clermiston Primary School",
+      "Corstorphine Primary School",
+      "Gylemuir Primary School"
+    ],
+    "right": 3,
+    "info": "This is the emblem of Gylemuir Primary School.",
+    "photoKey": "school-emblem-4"
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "East Craigs Primary School",
+      "Corstorphine Primary School",
+      "Fox Covert Primary School",
+      "Gylemuir Primary School"
+    ],
+    "right": 0,
+    "info": "This is the emblem of East Craigs Primary School.",
+    "photoKey": "school-emblem-5"
   }
 ]
