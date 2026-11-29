@@ -887,5 +887,70 @@
     "right": 0,
     "info": "This is the emblem of East Craigs Primary School.",
     "photoKey": "school-emblem-5"
+  },
+  {
+    "emoji": "🏫",
+    "q": "Which local primary school is this emblem from?",
+    "a": [
+      "Clermiston Primary School",
+      "Carrick Knowe Primary School",
+      "East Craigs Primary School",
+      "Gylemuir Primary School"
+    ],
+    "right": 1,
+    "info": "This is the emblem of Carrick Knowe Primary School.",
+    "photoKey": "school-emblem-6"
+  },
+  {
+    "emoji": "🎓",
+    "q": "Which local secondary school is this emblem from?",
+    "a": [
+      "St Augustine’s High School",
+      "The Royal High School",
+      "Craigmount High School",
+      "Forrester High School"
+    ],
+    "right": 2,
+    "info": "This is the emblem of Craigmount High School.",
+    "photoKey": "school-emblem-7"
+  },
+  {
+    "emoji": "🎓",
+    "q": "Which local secondary school is this emblem from?",
+    "a": [
+      "The Royal High School",
+      "Craigmount High School",
+      "Forrester High School",
+      "St Augustine’s High School"
+    ],
+    "right": 2,
+    "info": "This is the emblem of Forrester High School.",
+    "photoKey": "school-emblem-8"
+  },
+  {
+    "emoji": "🎓",
+    "q": "Which local secondary school is this emblem from?",
+    "a": [
+      "Craigmount High School",
+      "Forrester High School",
+      "St Augustine’s High School",
+      "The Royal High School"
+    ],
+    "right": 2,
+    "info": "This is the emblem of St Augustine’s High School.",
+    "photoKey": "school-emblem-9"
+  },
+  {
+    "emoji": "🎓",
+    "q": "Which local secondary school is this emblem from?",
+    "a": [
+      "Forrester High School",
+      "St Augustine’s High School",
+      "The Royal High School",
+      "Craigmount High School"
+    ],
+    "right": 2,
+    "info": "This is the emblem of The Royal High School.",
+    "photoKey": "school-emblem-10"
   }
 ]
