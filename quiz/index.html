@@ -145,7 +145,7 @@ a{color:var(--pine);font-weight:750}
       <span class="pill">🔁 Different mix each time</span><span class="pill">⏳ 20 seconds per question</span><span class="pill">🔥 Streak bonuses</span>
       <span class="pill">👨‍👩‍👧 Good for all ages</span>
     </div>
-    <p class="small" id="bankCount">68 questions in the bank</p><button class="primary" id="start">Start the Christmas challenge →</button>
+    <p class="small" id="bankCount">68 questions in the bank</p><label style="display:block;margin:12px auto;font-size:15px;max-width:480px"><input type="checkbox" id="countRounds"> Help Bloom count plays. Save a random ID in this browser and share round starts, scores and which questions I got right. My leaderboard name stays on this device.</label><button class="primary" id="start">Start the Christmas challenge →</button>
     <p class="small" style="margin-top:22px">Come back and play again — each round draws 10 random local-history questions.</p><p><a class="secondary" style="display:inline-flex;text-decoration:none;margin-top:8px" href="map.html">🗺 Try the new Find It in Corstorphine map challenge →</a></p>
     <div class="codehint small"><strong>For organisers:</strong> this file has one editable <strong>questionBank</strong> section near the bottom. You can add more questions there whenever you like.</div>
   </section>
@@ -566,7 +566,25 @@ function shuffledCopy(arr){
 }
 
 
+let attempt=null;
+function recordRound(done){
+ try{
+ if(!done){
+ attempt=null;
+ if(!$('countRounds').checked)return;
+ const key='bloom-quiz-browser-v1';
+ let b=localStorage.getItem(key)||crypto.randomUUID();
+ localStorage.setItem(key,b);
+ attempt={id:crypto.randomUUID(),b,a:null,answers:[]};
+ }
+ if(!attempt)return;
+ const {id,b,answers}=attempt;
+ fetch('https://bloom-quiz-counts.romansinscotland.chatgpt.site/play',{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({id,b,a:done?answers:null})}).catch(()=>{});
+ if(done)attempt=null;
+ }catch{attempt=null}
+}
 function buildRound(){
+  recordRound(false);
   const numberToAsk = Math.min(quizSettings.questionsPerRound, questionBank.length);
   const photoQuestions = shuffledCopy(questionBank.filter(q => q.photoKey));
   const nonPhotoQuestions = shuffledCopy(questionBank.filter(q => !q.photoKey));
@@ -636,6 +654,7 @@ function selectAnswer(index){
   locked = true;stopTimer();
   const q = roundQuestions[currentIndex];
   const isRight = index === q.right;
+  if(attempt)attempt.answers[currentIndex]=[q.q,Number(isRight)];
   if(isRight){
     score++; streak++;
     const speedBonus=secondsLeft*5;
@@ -671,6 +690,7 @@ function selectAnswer(index){
 }
 
 function finishRound(){
+  recordRound(true);
   let title = 'Curious Corstorphiner';
   let medal = '🔎';
   let message = 'You’ve discovered some lovely local stories. Why not play again for a different set of questions?';
